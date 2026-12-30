@@ -8,7 +8,7 @@
 
 - `项目一_三国RAG/`
   - `rag_app.py`：工程化入口，支持 KG、TF-IDF、BGE Embedding、RRF 混合检索、RAG 回答和 Gradio
-  - `eval/`：20 题检索评测集、评测脚本与结果（Hit@1/Hit@3/MRR）
+  - `eval/`：20 题检索评测与 20 题生成回答评测脚本、题目和结果（Hit@1/Hit@3/MRR、准确率/拒答率）
   - `nlp_lab2.ipynb`（课程实验二）：知识图谱 + TF-IDF/FAISS + 智谱 LLM 的原始 RAG Notebook
   - `data/group1/`：`kg.csv`、`docs.txt`（三国组）
   - `models/bge-small-zh-v1.5/`：本地 BGE 模型（不提交 Git）
@@ -50,7 +50,10 @@ $env:ZHIPUAI_API_KEY = "你的新 Key"
 ```powershell
 & "C:\Users\JIEGER\PyCharmMiscProject\.venv\Scripts\python.exe" rag_app.py --query "关羽的武器是什么？" --method hybrid --retrieve-only
 & "C:\Users\JIEGER\PyCharmMiscProject\.venv\Scripts\python.exe" eval\eval_retrieval.py
+& "C:\Users\JIEGER\PyCharmMiscProject\.venv\Scripts\python.exe" eval\eval_answers.py
 ```
+
+  `eval_answers.py` 会调用 `glm-4-flash` 约 80 次，耗时约 2–3 分钟，需要可用 API Key；结果与错误分析见 `项目一_三国RAG/README.md`。
 
   也可用 PyCharm 打开 `项目一_三国RAG/nlp_lab2.ipynb` 查看原始课程实验过程。
 - 项目二（情感分析）：打开 `项目二_情感分析/nlp_lab1.ipynb` 运行。

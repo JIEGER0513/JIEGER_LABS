@@ -1,0 +1,5 @@
+﻿mode,mode_label,total,answerable_accuracy,unanswerable_refusal_rate,answerable_abstain_rate,unanswerable_abstain_phrase_rate,overall_accuracy,error_count,avg_latency_s,avg_answer_chars
+pure_llm,纯 LLM,20,0.8750,0.0000,0.0000,0.0000,0.7000,0,3.16,124.7
+tfidf_rag,TF-IDF RAG,20,1.0000,1.0000,0.0000,1.0000,1.0000,0,1.45,13.1
+embedding_rag,向量 RAG,20,1.0000,1.0000,0.0000,1.0000,1.0000,0,1.10,13.1
+kg_hybrid_rag,KG+混合 RAG,20,1.0000,1.0000,0.0000,1.0000,1.0000,0,1.47,13.2

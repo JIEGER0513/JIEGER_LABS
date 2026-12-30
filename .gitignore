@@ -14,3 +14,4 @@ venv/
 *.pth
 *.pt
 *.ckpt
+项目一_三国RAG/eval/answer_checkpoint.jsonl

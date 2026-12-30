@@ -239,7 +239,13 @@ class RAGApp:
             contexts.append(f"【文档片段 #{hit.chunk_id} · 分数 {hit.score:.4f}】\n{hit.text}")
         return "\n\n".join(contexts) if contexts else "(无相关信息)", hits
 
-    def chat_llm(self, prompt: str, system: str | None = None) -> str:
+    def chat_llm(
+        self,
+        prompt: str,
+        system: str | None = None,
+        temperature: float = 0.3,
+        max_tokens: int | None = None,
+    ) -> str:
         api_key = os.getenv("ZHIPUAI_API_KEY", "")
         if not api_key:
             raise RuntimeError("请先设置环境变量 ZHIPUAI_API_KEY 后再调用大模型")
@@ -251,11 +257,14 @@ class RAGApp:
         if system:
             messages.append({"role": "system", "content": system})
         messages.append({"role": "user", "content": prompt})
-        response = self._client.chat.completions.create(
-            model=self.chat_model,
-            messages=messages,
-            temperature=0.3,
-        )
+        request = {
+            "model": self.chat_model,
+            "messages": messages,
+            "temperature": temperature,
+        }
+        if max_tokens is not None:
+            request["max_tokens"] = max_tokens
+        response = self._client.chat.completions.create(**request)
         return response.choices[0].message.content or ""
 
     def rag_answer(
@@ -264,15 +273,27 @@ class RAGApp:
         method: str = "hybrid",
         use_kg: bool = True,
         top_k: int = 3,
+        temperature: float = 0.3,
+        max_tokens: int | None = None,
     ) -> tuple[str, str]:
         context, _ = self.get_context(question, method=method, use_kg=use_kg, top_k=top_k)
         system_prompt = (
             "你是一个专业的问答助手。请严格根据下面提供的参考信息回答问题。\n"
-            "如果参考信息中没有相关内容，请直接回答“根据已有资料无法确定”。\n"
-            "不要编造任何不在参考信息中的内容。"
+            "- 如果参考信息中含有与问题相关的内容，即使措辞与问题不完全相同"
+            "（例如问题说“三请”，资料写“三顾”），也应根据参考信息给出简洁、明确的答案。\n"
+            "- 只有当参考信息完全没有相关内容时，才回答“根据已有资料无法确定”。\n"
+            "- 不要编造任何不在参考信息中的内容。"
         )
         user_prompt = f"参考信息：\n{context}\n\n问题：{question}\n\n请回答："
-        return self.chat_llm(user_prompt, system=system_prompt), context
+        return (
+            self.chat_llm(
+                user_prompt,
+                system=system_prompt,
+                temperature=temperature,
+                max_tokens=max_tokens,
+            ),
+            context,
+        )
 
     def demo_modes(self) -> list[str]:
         modes = ["纯 LLM", "TF-IDF RAG"]

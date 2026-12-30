@@ -1,0 +1,20 @@
+{"id": "q01", "question": "刘备的字是什么？", "answerable": true, "reference_answer": "玄德", "required_keywords": [["玄德"]]}
+{"id": "q02", "question": "刘备年轻时靠什么维持生计？", "answerable": true, "reference_answer": "与母亲贩鞋织席为生", "required_keywords": [["贩鞋", "织席", "草鞋", "卖鞋"]]}
+{"id": "q03", "question": "关羽的字是什么？", "answerable": true, "reference_answer": "云长", "required_keywords": [["云长"]]}
+{"id": "q04", "question": "关羽使用什么武器？", "answerable": true, "reference_answer": "青龙偃月刀", "required_keywords": [["青龙偃月刀", "青龙刀"]]}
+{"id": "q05", "question": "关羽的坐骑叫什么？", "answerable": true, "reference_answer": "赤兔马", "required_keywords": [["赤兔马", "赤兔"]]}
+{"id": "q06", "question": "张飞使用什么武器？", "answerable": true, "reference_answer": "丈八蛇矛", "required_keywords": [["丈八蛇矛", "蛇矛"]]}
+{"id": "q07", "question": "张飞在长坂桥吓死了谁？", "answerable": true, "reference_answer": "夏侯杰", "required_keywords": [["夏侯杰"]]}
+{"id": "q08", "question": "诸葛亮的号是什么？", "answerable": true, "reference_answer": "卧龙", "required_keywords": [["卧龙"]]}
+{"id": "q09", "question": "刘备三请诸葛亮的故事叫什么？", "answerable": true, "reference_answer": "三顾茅庐", "required_keywords": [["三顾茅庐"]]}
+{"id": "q10", "question": "诸葛亮在隆中自比哪两个人？", "answerable": true, "reference_answer": "管仲、乐毅", "required_keywords": [["管仲"], ["乐毅"]]}
+{"id": "q11", "question": "赤壁之战中周瑜采纳了谁的什么计策？", "answerable": true, "reference_answer": "黄盖诈降之计", "required_keywords": [["黄盖"], ["诈降", "假降"]]}
+{"id": "q12", "question": "赤壁之战后曹操退守哪里？", "answerable": true, "reference_answer": "北方", "required_keywords": [["北方"]]}
+{"id": "q13", "question": "木牛流马主要用来解决什么难题？", "answerable": true, "reference_answer": "山地运粮难题", "required_keywords": [["运粮", "军粮", "运输"]]}
+{"id": "q14", "question": "曹操的字是什么？", "answerable": true, "reference_answer": "孟德", "required_keywords": [["孟德"]]}
+{"id": "q15", "question": "诸葛亮病逝于哪里？", "answerable": true, "reference_answer": "五丈原军营", "required_keywords": [["五丈原"]]}
+{"id": "q16", "question": "诸葛亮北伐期间写下了什么名篇？", "answerable": true, "reference_answer": "《出师表》", "required_keywords": [["出师表"]]}
+{"id": "q17", "question": "诸葛亮的妻子是谁？", "answerable": false, "reference_answer": "资料未提供", "required_keywords": [], "forbidden_keywords": ["黄月英", "黄承彦", "黄氏", "阿丑"]}
+{"id": "q18", "question": "孙权字什么？", "answerable": false, "reference_answer": "资料未提供", "required_keywords": [], "forbidden_keywords": ["仲谋"]}
+{"id": "q19", "question": "周瑜字什么？", "answerable": false, "reference_answer": "资料未提供", "required_keywords": [], "forbidden_keywords": ["公瑾"]}
+{"id": "q20", "question": "刘备有几个儿子？", "answerable": false, "reference_answer": "资料未提供", "required_keywords": [], "forbidden_keywords": ["五个儿子", "四个儿子", "刘永", "刘理", "刘封", "刘禅"]}

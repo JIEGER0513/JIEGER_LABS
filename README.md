@@ -7,8 +7,11 @@
 ## 目录结构
 
 - `项目一_三国RAG/`
-  - `nlp_lab2.ipynb`（课程实验二）：知识图谱 + TF-IDF/FAISS + 智谱 LLM 的 RAG Notebook
+  - `rag_app.py`：工程化入口，支持 KG、TF-IDF、BGE Embedding、RRF 混合检索、RAG 回答和 Gradio
+  - `eval/`：20 题检索评测集、评测脚本与结果（Hit@1/Hit@3/MRR）
+  - `nlp_lab2.ipynb`（课程实验二）：知识图谱 + TF-IDF/FAISS + 智谱 LLM 的原始 RAG Notebook
   - `data/group1/`：`kg.csv`、`docs.txt`（三国组）
+  - `models/bge-small-zh-v1.5/`：本地 BGE 模型（不提交 Git）
   - `comparison.csv`、`kg.html`：运行输出
 - `项目二_情感分析/`
   - `nlp_lab1.ipynb`（课程实验一）：BERT 情感分析 Notebook
@@ -34,7 +37,7 @@ C:\Users\JIEGER\PyCharmMiscProject\.venv\Scripts\python.exe
 & "C:\Users\JIEGER\PyCharmMiscProject\.venv\Scripts\python.exe" -m pip install -r requirements.txt
 ```
 
-项目一（三国RAG）运行前必须设置智谱 API Key 环境变量（不要写进代码或提交到仓库）：
+项目一（三国RAG）的检索、评测和 `--retrieve-only` 无需 API Key；完整 RAG 回答和 Gradio 演示需设置智谱 API Key 环境变量（不要写进代码或提交到仓库）。Embedding 使用本地 `models/bge-small-zh-v1.5` 模型：
 
 ```powershell
 $env:ZHIPUAI_API_KEY = "你的新 Key"
@@ -42,7 +45,14 @@ $env:ZHIPUAI_API_KEY = "你的新 Key"
 
 ## 运行方式
 
-- 项目一（三国RAG）：用 PyCharm 打开 `项目一_三国RAG/nlp_lab2.ipynb`，选择上述解释器后运行；Notebook 中的 `os.chdir` 已指向本目录。
+- 项目一（三国RAG）：在 `项目一_三国RAG` 目录下运行：
+
+```powershell
+& "C:\Users\JIEGER\PyCharmMiscProject\.venv\Scripts\python.exe" rag_app.py --query "关羽的武器是什么？" --method hybrid --retrieve-only
+& "C:\Users\JIEGER\PyCharmMiscProject\.venv\Scripts\python.exe" eval\eval_retrieval.py
+```
+
+  也可用 PyCharm 打开 `项目一_三国RAG/nlp_lab2.ipynb` 查看原始课程实验过程。
 - 项目二（情感分析）：打开 `项目二_情感分析/nlp_lab1.ipynb` 运行。
 - 项目三（群智能算法）：在 `项目三_群智能算法` 目录下运行：
 

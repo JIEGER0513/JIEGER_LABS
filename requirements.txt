@@ -1,6 +1,7 @@
 # 三个实验统一依赖（在 Python 3.14 + Windows 上验证过）
 torch>=2.11
 transformers>=5.0
+huggingface-hub>=0.30
 pandas>=3.0
 numpy>=2.4
 scikit-learn>=1.8

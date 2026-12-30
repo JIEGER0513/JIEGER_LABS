@@ -1,0 +1,4 @@
+﻿method,questions,hit_at_1,hit_at_3,mrr,elapsed_s
+tfidf,20,0.8500,1.0000,0.9250,0.00
+embedding,20,0.9000,1.0000,0.9500,0.12
+hybrid,20,0.9000,1.0000,0.9500,0.13

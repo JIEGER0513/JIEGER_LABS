@@ -1,0 +1,20 @@
+{"question": "关羽的字是什么？", "evidence": ["云长"], "answer": "云长"}
+{"question": "关羽使用什么武器？", "evidence": ["青龙偃月刀"], "answer": "青龙偃月刀"}
+{"question": "关羽的坐骑叫什么？", "evidence": ["赤兔马"], "answer": "赤兔马"}
+{"question": "张飞使用什么武器？", "evidence": ["丈八蛇矛"], "answer": "丈八蛇矛"}
+{"question": "张飞在长坂桥吓死了谁？", "evidence": ["夏侯杰"], "answer": "夏侯杰"}
+{"question": "诸葛亮的号是什么？", "evidence": ["卧龙"], "answer": "卧龙"}
+{"question": "诸葛亮出山前在哪里耕地读书？", "evidence": ["隆中"], "answer": "隆中"}
+{"question": "刘备三请诸葛亮出山的故事叫什么？", "evidence": ["三顾茅庐"], "answer": "三顾茅庐"}
+{"question": "刘备年轻时靠什么维持生计？", "evidence": ["贩鞋织席"], "answer": "贩鞋织席为生"}
+{"question": "刘备的籍贯是哪里？", "evidence": ["涿郡涿县"], "answer": "涿郡涿县"}
+{"question": "关羽的籍贯是哪里？", "evidence": ["河东郡解县"], "answer": "河东郡解县"}
+{"question": "曹操的字是什么？", "evidence": ["孟德"], "answer": "孟德"}
+{"question": "赤壁之战中周瑜采用了谁的火攻计策？", "evidence": ["黄盖诈降"], "answer": "黄盖诈降之计"}
+{"question": "赤壁之战后曹操退守哪里？", "evidence": ["退守北方"], "answer": "北方"}
+{"question": "木牛流马主要用来做什么？", "evidence": ["运送军粮"], "answer": "解决山地运粮难题"}
+{"question": "诸葛亮在哪里病逝？", "evidence": ["五丈原"], "answer": "五丈原军营"}
+{"question": "诸葛亮北伐期间写下了什么名篇？", "evidence": ["出师表"], "answer": "《出师表》"}
+{"question": "谁在隆中自比管仲、乐毅？", "evidence": ["管仲", "乐毅"], "answer": "诸葛亮"}
+{"question": "曹操手下有哪些谋士？", "evidence": ["荀彧", "郭嘉"], "answer": "荀彧、郭嘉、贾诩、司马懿等"}
+{"question": "孙权在赤壁之战后巩固了哪里？", "evidence": ["江东"], "answer": "江东"}

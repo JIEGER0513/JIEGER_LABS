@@ -1,5 +1,8 @@
 pandas>=3.0
 numpy>=2.4
+torch>=2.11
+transformers>=5.0
+huggingface-hub>=0.30
 scikit-learn>=1.8
 networkx>=3.6
 faiss-cpu==1.12.0

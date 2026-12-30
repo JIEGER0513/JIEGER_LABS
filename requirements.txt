@@ -1,0 +1,19 @@
+# 三个实验统一依赖（在 Python 3.14 + Windows 上验证过）
+torch>=2.11
+transformers>=5.0
+pandas>=3.0
+numpy>=2.4
+scikit-learn>=1.8
+seaborn>=0.13
+tqdm>=4.70
+matplotlib>=3.10
+networkx>=3.6
+faiss-cpu==1.12.0   # 1.16.x 在本机会被系统应用程序控制策略拦截，锁定 1.12.0
+zhipuai>=2.1.5
+gradio>=6.0
+pyvis>=0.3.2
+ipython>=9.0
+jupyter>=1.1
+ipykernel>=7.0
+nbformat>=5.10
+nbconvert==7.16.6   # 7.18 依赖 turbohtml，本机被应用程序控制策略拦截，锁定 7.16.6

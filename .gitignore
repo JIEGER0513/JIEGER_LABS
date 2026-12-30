@@ -1,0 +1,16 @@
+.idea/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.log
+.venv/
+venv/
+项目一_三国RAG/models/
+项目二_情感分析/models/
+项目二_情感分析/my_sentiment_model/
+*.bin
+*.safetensors
+*.pth
+*.pt
+*.ckpt

@@ -1,0 +1,11 @@
+torch>=2.11
+transformers>=5.0
+pandas>=3.0
+numpy>=2.4
+scikit-learn>=1.8
+seaborn>=0.13
+tqdm>=4.70
+matplotlib>=3.10
+jupyter>=1.1
+ipykernel>=7.0
+nbconvert==7.16.6   # 7.18 的 turbohtml 在本机被应用程序控制策略拦截

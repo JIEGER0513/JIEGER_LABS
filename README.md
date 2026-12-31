@@ -1,4 +1,4 @@
-# JIEGER_LADS
+# JIEGER_LABS
 
 三个 AI 课程项目的统一仓库：项目一=三国 RAG，项目二=情感分析，项目三=群智能算法。
 
